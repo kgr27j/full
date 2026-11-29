@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg-guide.com/wltv.gz, https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/it.xml.gz" url-tvg="http://epg-guide.com/wltv.gz, https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/it.xml.gz" 
-#EXTINF:-1 group-title="Fullmix",---LAST UPDATE 28/11/2026---
+#EXTINF:-1 group-title="Fullmix",---LAST UPDATE 29/11/2026---
 https://patbuweb.com/iptv/e2liste/startend.avi
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Belfagor2005/TivuStreamList/refs/heads/list/logoz/regioni/rai.png" group-title="Canali RAI",=== Canali RAI===
@@ -189,40 +189,14 @@ https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 #EXTINF:-1 tvg-id="LA7" tvg-name="LA7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/317px-LA7_-_Logo_2011.svg.png" group-title="La 7",LA7
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 
-#EXTINF:-1 tvg-id="=== SKY ===" tvg-name="=== SKY ===" tvg-logo="https://tivustream.website/logoz/logo.png" group-title="SKY",=== SKY ===
+#EXTINF:-1 tvg-id="=== SKY ===" tvg-name="=== SKY ===" tvg-logo="https://tivustream.website/logoz/logo.png" group-title="<Sky",=== SKY ===
 http://patbuweb.com/iptv/e2liste/startend.avi
-#EXTINF:-1 tvg-id="tv8" tvg-name="tv8" tvg-logo="https://api.superguidatv.it/v1/channels/237/logo?width=300" group-title="SKY",tv8
+#EXTINF:-1 tvg-id="Tv8.it" tvg-chno="8" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/tv8.png" group-title="Sky",TV8
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 #EXTINF:-1 tvg-id="Cielo" tvg-name="Cielo" tvg-logo="https://api.superguidatv.it/v1/channels/239/logo?width=300" group-title="SKY",Cielo
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
-#EXTINF:-1 tvg-id="Sky TG24" tvg-name="Sky TG24" tvg-logo="" group-title="SKY",Sky TG24
+#EXTINF:-1 tvg-id="Sky TG24" tvg-name="Sky TG24" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/skytg24.png" group-title="SKY",Sky TG24
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/12221/web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
-#EXTINF:-1 tvg-id="Tv8" tvg-name="Tv8" tvg-logo="https://pbs.twimg.com/profile_images/1074677376217427968/C9GfHiLI.jpg" group-title="SKY",Tv8
-http://q5m4k4i3y2a483y2h4n4.team.look-pvt.com:80/live/Riccardo10/mDlE59A7nD/89424.ts
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="https://topita.logosmig.fyi/rossiQ/tv8hd.png" group-title="SKY",TV8
-http://marianna484.ddns.net:8000/pz_ora/7Gd6sG4t/26767
-#EXTINF:-1 tvg-id="Cielo" tvg-name="Cielo" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/cielo.png" group-title="SKY",Cielo
-http://q5m4k4i3y2a483y2h4n4.team.look-pvt.com:80/live/Riccardo10/mDlE59A7nD/32878.ts
-#EXTINF:-1 tvg-id="Cielo HD" tvg-name="Cielo HD" tvg-logo="http://odmsto.com/uploads/tv_image/sm/dmax-hd.png" group-title="SKY",Cielo HD
-http://marianna484.ddns.net:8000/pz_ora/7Gd6sG4t/26759
-#EXTINF:-1 tvg-id="Sky TG24" tvg-name="Sky TG24" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/skytg24.png" group-title="SKY",Sky TG24
-http://marianna484.ddns.net:8000/pz_ora/7Gd6sG4t/26759
-#EXTINF:-1 tvg-id="Sky TG24" tvg-name="Sky TG24" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/skytg24.png" group-title="SKY",Sky TG24
-http://q5m4k4i3y2a483y2h4n4.team.look-pvt.com:80/live/Riccardo10/mDlE59A7nD/89398.ts
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/tv8.png" group-title="SKY",TV8
-https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnea=st=1701861650~exp=1765449000~acl=/*~hmac=84c9f3f71e57b13c3a67afa8b29a8591ea9ed84bf786524399545d94be1ec04d
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="SKY",TV8
-https://www.mytivu.it/Application/Channels/TV8.php
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="SKY",TV8
-http://188.12.112.110:4000/play/a04c
-#EXTINF:-1 tvg-id="Sky TG24" tvg-name="Sky TG24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Sky_TG24_-_Logo_2018.svg/1280px-Sky_TG24_-_Logo_2018.svg.png" group-title="SKY",Sky TG24
-http://marianna484.ddns.net:8000/pz_ora/7Gd6sG4t/27072
-#EXTINF:-1 tvg-id="Sky TG 24" tvg-name="Sky TG 24" tvg-logo="" group-title="SKY",Sky TG 24
-https://www.mytivu.it/Application/Channels/SkyTG24.php
-#EXTINF:-1 tvg-id="Sky TG24" tvg-name="Sky TG24" tvg-logo="http://odmsto.com/uploads/tv_image/sm/dmax-hd.png" group-title="SKY",Sky TG24 1
-http://188.12.112.110:4000/play/a04e
-#EXTINF:-1 tvg-id="Cielo" tvg-name="Cielo" tvg-logo="https://static.sky.it/static_clientlibs/skycielo/clientlibs/clientlib-site/resources/images/facebook.jpg" group-title="SKY",Cielo
-https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnea=st=1701861650~exp=1765449000~acl=/*~hmac=84c9f3f71e57b13c3a67afa8b29a8591ea9ed84bf786524399545d94be1ec04d
 
 
 #EXTINF:-1 tvg-id="=== Discovery ===" tvg-name="=== Discovery ===" tvg-logo="https://tivustream.website/logoz/logo.png" group-title="Discovery",=== Discovery ===
@@ -271,55 +245,15 @@ https://jmp2.uk/stvp-IT800002CE
 
 
 
-#EXTINF:-1 tvg-id="===Svizzera===" tvg-name="===Svizzera===" tvg-logo="https://tivustream.website/logoz/logo.png" group-title="Svizzera",===Svizzera===
-http://patbuweb.com/iptv/e2liste/startend.avi
-#EXTINF:-1 tvg-id="RSI LA 1" tvg-name="RSI LA 1" tvg-logo="http://origin.visionblack.xyz/nw/TV%20SAT%201/2/Rsi%20la%201/la1-hd.png" group-title="Svizzera",RSI La1
-http://amazingiptv1.one:8080/AhmetPapaGuengoer/XLP8qSZ3K8M3/522189
-#EXTINF:-1 tvg-id="" tvg-name="CH: RSI LA 1 HEVC" tvg-logo="http://sltv-icon.cms-s.com/logo/Switzerland/rsi_la1.png" group-title="Svizzera",CH: RSI LA 1 HEVC
-http://amazingiptv1.one:8080/AhmetPapaGuengoer/XLP8qSZ3K8M3/522190
-#EXTINF:-1 tvg-id="RSI LA 2" tvg-name="RSI LA 2" tvg-logo="http://origin.visionblack.xyz/nw/TV%20SAT%201/2/Rsi%20la2/la2-hd.png" group-title="Svizzera",RSI La2
-http://amazingiptv1.one:8080/AhmetPapaGuengoer/XLP8qSZ3K8M3/522191
-#EXTINF:-1 tvg-id="" tvg-name="CH: RSI LA 2 HEVC" tvg-logo="http://sltv-icon.cms-s.com/logo/Switzerland/rsi_la2.png" group-title="Svizzera",CH: RSI LA 2 HEVC
-http://amazingiptv1.one:8080/AhmetPapaGuengoer/XLP8qSZ3K8M3/522192
-
-#EXTINF:-1 tvg-id="RTS Info HD" tvg-name="RTS Info HD" tvg-logo="" group-title="Svizzera",||CH|| RTS UN FHD
-http://obsfullhd.tv:25461/live/lacherejc/OannyVVIL2/52307.ts
-#EXTINF:-1 tvg-id="RTS Info HD" tvg-name="RTS Info HD" tvg-logo="" group-title="Svizzera",||CH|| RTS 1 HD
-http://obsfullhd.tv:25461/live/lacherejc/OannyVVIL2/73591.ts
-#EXTINF:-1 tvg-id="RTS Info HD" tvg-name="RTS Info HD" tvg-logo="" group-title="Svizzera",||CH|| RTS DEUX FHD
-http://obsfullhd.tv:25461/live/lacherejc/OannyVVIL2/52308.ts
-#EXTINF:-1 tvg-id="RTS Info HD" tvg-name="RTS Info HD" tvg-logo="" group-title="Svizzera",||CH|| SRF 1 HD
-http://obsfullhd.tv:25461/live/lacherejc/OannyVVIL2/52329.ts
 
 
-#EXTINF:-1 tvg-id="RTS Info HD" tvg-name="RTS Info HD" tvg-logo="" group-title="Svizzera",RTS Info HD
-https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8
+#EXTINF:-1 tvg-id="RSI LA 1" tvg-name="RSI LA 1" tvg-logo="http://origin.visionblack.xyz/nw/TV%20SAT%201/2/Rsi%20la%201/la1-hd.png" group-title="Svizzera",RSI LA 1 HD
+http://31.43.191.125:8080/restream/restream/135869
+#EXTINF:-1 tvg-id="" tvg-name="CH: RSI LA 1 HEVC" tvg-logo="http://sltv-icon.cms-s.com/logo/Switzerland/rsi_la1.png" group-title="Svizzera",RSI LA 2 FHD
+http://31.43.191.125:8080/restream/restream/135871
+#EXTINF:-1 tvg-id="" tvg-name="CH: RSI LA 2 HEVC" tvg-logo="http://sltv-icon.cms-s.com/logo/Switzerland/rsi_la2.png" group-title="Svizzera",RSI LA 2 HD
+http://31.43.191.125:8080/restream/restream/135872
 
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",ORF 1
-https://lb.dstv.cx/ORF1/index.m3u8
-#EXTINF:-1 tvg-id="ORF 2" tvg-name="ORF 2" tvg-logo="" group-title="Svizzera",ORF 2
-https://fl-003.live.p7s1video.net/378e5cf8/t_003/orf2-at/cenc-default.m3u8
-#EXTINF:-1 tvg-id="ORF III HD (720p)" tvg-name="ORF III HD (720p)" tvg-logo="" group-title="Svizzera",ORF III
-https://orf3-247.mdn.ors.at/orf/orf3/qxa-247/playlist.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",Das Erste (Alemania) (🇩🇪)
-http://143.244.63.87/ard/index.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",ZDF (Alemania) (🇩🇪)
-http://79.127.207.193:80/ZDF/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",France 2 (Francia) (🇫🇷)
-http://79.127.207.193:80/France2/playlist.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",France 3 (Francia) (🇫🇷)
-http://151.80.18.177:86/France_3_HD/index.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",France 5 (Francia) (🇫🇷)
-http://151.80.18.177:86/France_5_HD/index.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",Animaux (Francia) (🇫🇷)
-http://84.17.50.102:80/animaux/index.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",Arte (Francia) (🇫🇷)
-http://151.80.18.177:86/ARTE_HD/index.m3u8
-#EXTINF:-1 tvg-id="ORF 1" tvg-name="ORF 1" tvg-logo="" group-title="Svizzera",AB1 (Francia) (🇫🇷)
-http://151.80.18.177:86/AB1/index.m3u8
 
 
 #EXTINF:-1 tvg-id="=== Estero ===" tvg-name="=== Estero ===" tvg-logo="https://tivustream.website/logoz/logo.png" group-title="Estero",=== Estero ===
@@ -4604,7 +4538,8 @@ https://cdnlivetv.tv/secure/api/v1/6a288d2b81d8192bb76ccca0/playlist.m3u8?token=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6a288d2b81d8192bb76ccca2/playlist.m3u8?token=NmEyODhkMmI4MWQ4MTkyYmI3NmNjY2EyOjE3OTE0MDY4MDUwNjg6Y2RubGl2ZXR2LnR2OjE0MmM1M2VlYjVmOWYwMGUuMDI3ZmYzOTkwYWVjODQwNjc4ZjgwNjFhYThjNjQwNWQ4NmNiYWE2MzQwNmYwYTNjZTM1OGJlZGM5MmEzY2M4Zg
 
-
+#EXTINF:-1 tvg-id="Golazo Network (Serie A)" tvg-name="Golazo Network (Serie A)" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D5FE2064-E664-4725-A0EC-BF43F6CF2A43/3-1x1.png" group-title="SPORT",CA ★ TLN 
+http://flixprime.vip/5UN3XVED7JAM/3AZAOANPIDU9RYNU/433145
 #EXTINF:-1 tvg-id="CBS Sports HQ" tvg-name="CBS Sports HQ" tvg-logo="" group-title="SPORT",CBS Sports HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1 tvg-id="CBS SPORTS GOLAZO NETWORK HD" tvg-name="CBS SPORTS GOLAZO NETWORK HD" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG.png" group-title="SPORT",CBS SPORTS GOLAZO NETWORK HD
@@ -4613,6 +4548,13 @@ https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1 tvg-id="CBS Sports Network USA SD" tvg-name="CBS Sports Network USA SD" tvg-logo="" group-title="SPORT",CBS Sports Network USA
 http://oa8.tvmain.icu:8080/95956512/16845652/10454
+#EXTINF:-1 tvg-id="CBS Sports Network USA SD" tvg-name="CBS Sports Network USA SD" tvg-logo="" group-title="SPORT", ★ CBS SPORTS
+http://flixprime.vip/5UN3XVED7JAM/3AZAOANPIDU9RYNU/381559
+#EXTINF:-1 tvg-id="CBS Sports Network USA SD" tvg-name="CBS Sports Network USA SD" tvg-logo="" group-title="SPORT",US ★ CBS SPORTS NETWORK HD 
+http://flixprime.vip/5UN3XVED7JAM/3AZAOANPIDU9RYNU/94882
+#EXTINF:-1 tvg-id="CBS Sports Network USA SD" tvg-name="CBS Sports Network USA SD" tvg-logo="" group-title="SPORT",US ★ CBS SPORTS NETWORK HD
+http://flixprime.vip/5UN3XVED7JAM/3AZAOANPIDU9RYNU/96181
+
 #EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="SPORT",CBS Sports Golazo Network VPN USA
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="SPORT",CBS Sports HQ VPN USA
