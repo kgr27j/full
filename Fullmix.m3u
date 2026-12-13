@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg-guide.com/wltv.gz, https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/it.xml.gz" url-tvg="http://epg-guide.com/wltv.gz, https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/it.xml.gz" 
-#EXTINF:-1 group-title="Fullmix",---LAST UPDATE 08/12/2026---
+#EXTINF:-1 group-title="Fullmix",---LAST UPDATE 13/12/2026---
 https://patbuweb.com/iptv/e2liste/startend.avi
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Belfagor2005/TivuStreamList/refs/heads/list/logoz/regioni/rai.png" group-title="Canali RAI",=== Canali RAI===
@@ -4083,10 +4083,6 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8
 
 #EXTINF:-1 tvg-id="=== SPORT ===" tvg-name="=== SPORT ===" tvg-logo="https://tivustream.website/logoz/logo.png" group-title="SPORT",=== SPORT ===
 http://patbuweb.com/iptv/e2liste/startend.avi
-#EXTINF:-1 tvg-id="Eurosport1.fr@Italy" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="SPORT",Eurosport 1 Italia (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Italy" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="SPORT",Eurosport 2 Italia (540p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Sportitalia" tvg-name="Sportitalia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA2200010O1_20230412T042536SQUARE.png_20230412042536.png" group-title="SPORT",Sportitalia
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/1920x1080_4540800/chunklist.m3u8
@@ -4233,156 +4229,26 @@ http://cord-cutter.net:8080/QKg04k/211983/57295
 
 
 
-#EXTINF:-1 tvg-id="IT - ZONA DAZN HD" tvg-name="IT - ZONA DAZN HD" tvg-logo="" group-title="SPORT",IT - ZONA DAZN HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/521193
-#EXTINF:-1 tvg-id="IT - ZONA DAZN SERIE A HD" tvg-name="IT - ZONA DAZN SERIE A HD" tvg-logo="" group-title="SPORT",IT - ZONA DAZN SERIE A HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/427430
-#EXTINF:-1 tvg-id="IT - DAZN SERIE A 2 HD-INTER" tvg-name="IT - DAZN SERIE A 2 HD-INTER" tvg-logo="" group-title="SPORT",IT - DAZN SERIE A 2 HD-INTER
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/427433
-#EXTINF:-1 tvg-id="IT - DAZN SERIE A 13 HD MONZA" tvg-name="IT - DAZN SERIE A 13 HD MONZA" tvg-logo="" group-title="SPORT",IT - DAZN SERIE A 13 HD MONZA
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/427481
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 1 HD" tvg-name="UK - TNT SPORTS 1 HD" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 1 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/348297
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 2 HD" tvg-name="UK - TNT SPORTS 2 HD" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 2 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/348298
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 2 HD²" tvg-name="UK - TNT SPORTS 2 HD²" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 2 HD²
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/17280
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 3 HD" tvg-name="UK - TNT SPORTS 3 HD" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 3 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/17279
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 3 HD²" tvg-name="UK - TNT SPORTS 3 HD²" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 3 HD²
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/348299
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 4 HD" tvg-name="UK - TNT SPORTS 4 HD" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 4 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/311555
-#EXTINF:-1 tvg-id="UK - TNT SPORTS 5 HD" tvg-name="UK - TNT SPORTS 5 HD" tvg-logo="" group-title="SPORT",UK - TNT SPORTS 5 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/311557
-#EXTINF:-1 tvg-id="US - CBS SPORTS GOLAZO NETWORK HD ◉" tvg-name="US - CBS SPORTS GOLAZO NETWORK HD ◉" tvg-logo="" group-title="SPORT",US - CBS SPORTS GOLAZO NETWORK HD ◉
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/521106
-#EXTINF:-1 tvg-id="US - CBS SPORTS NETWORK HD ◉" tvg-name="US - CBS SPORTS NETWORK HD ◉" tvg-logo="" group-title="SPORT",US - CBS SPORTS NETWORK HD ◉
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/213920
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 1 BIH FHD" tvg-name="EXYU - ARENA SPORT 1 BIH FHD" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 1 BIH FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74892
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 1 HD (HR)" tvg-name="EXYU - ARENA SPORT 1 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 1 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74897
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 1 HD (SR)" tvg-name="EXYU - ARENA SPORT 1 HD (SR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 1 HD (SR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74893
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 2 HD (HR)" tvg-name="EXYU - ARENA SPORT 2 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 2 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74898
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 2 HD (SR)" tvg-name="EXYU - ARENA SPORT 2 HD (SR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 2 HD (SR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74894
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 3 HD (HR)" tvg-name="EXYU - ARENA SPORT 3 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 3 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74899
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 3 HD (SR)" tvg-name="EXYU - ARENA SPORT 3 HD (SR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 3 HD (SR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74895
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 4 HD" tvg-name="EXYU - ARENA SPORT 4 HD" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 4 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74900
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 4 HD (SR)" tvg-name="EXYU - ARENA SPORT 4 HD (SR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 4 HD (SR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74896
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 5 HD (HR)" tvg-name="EXYU - ARENA SPORT 5 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 5 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/74901
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 5 HD (SR)" tvg-name="EXYU - ARENA SPORT 5 HD (SR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 5 HD (SR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/267472
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 6 HD (HR)" tvg-name="EXYU - ARENA SPORT 6 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 6 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/264022
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 7 HD (HR)" tvg-name="EXYU - ARENA SPORT 7 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 7 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/264023
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 8 HD (HR)" tvg-name="EXYU - ARENA SPORT 8 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 8 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/264024
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 9 HD (HR)" tvg-name="EXYU - ARENA SPORT 9 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 9 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/264025
-#EXTINF:-1 tvg-id="EXYU - ARENA SPORT 10 HD (HR)" tvg-name="EXYU - ARENA SPORT 10 HD (HR)" tvg-logo="" group-title="SPORT",EXYU - ARENA SPORT 10 HD (HR)
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/264026
-#EXTINF:-1 tvg-id="BA - ARENA PREMIUM 1 FHD ◉" tvg-name="BA - ARENA PREMIUM 1 FHD ◉" tvg-logo="" group-title="SPORT",BA - ARENA PREMIUM 1 FHD ◉
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059878
-#EXTINF:-1 tvg-id="BA - ARENA PREMIUM 2 FHD ◉" tvg-name="BA - ARENA PREMIUM 2 FHD ◉" tvg-logo="" group-title="SPORT",BA - ARENA PREMIUM 2 FHD ◉
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059879
-#EXTINF:-1 tvg-id="BA - ARENA PREMIUM 3 FHD ◉" tvg-name="BA - ARENA PREMIUM 3 FHD ◉" tvg-logo="" group-title="SPORT",BA - ARENA PREMIUM 3 FHD ◉
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059880
-#EXTINF:-1 tvg-id="BA - ARENA SPORT 2 FHD" tvg-name="BA - ARENA SPORT 2 FHD" tvg-logo="" group-title="SPORT",BA - ARENA SPORT 2 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059873
-#EXTINF:-1 tvg-id="BA - ARENA SPORT 3 FHD" tvg-name="BA - ARENA SPORT 3 FHD" tvg-logo="" group-title="SPORT",BA - ARENA SPORT 3 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059874
-#EXTINF:-1 tvg-id="BA - ARENA SPORT 4 FHD" tvg-name="BA - ARENA SPORT 4 FHD" tvg-logo="" group-title="SPORT",BA - ARENA SPORT 4 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059875
-#EXTINF:-1 tvg-id="BA - ARENA SPORT 5 FHD" tvg-name="BA - ARENA SPORT 5 FHD" tvg-logo="" group-title="SPORT",BA - ARENA SPORT 5 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059876
-#EXTINF:-1 tvg-id="BA - ARENA SPORT 6 FHD" tvg-name="BA - ARENA SPORT 6 FHD" tvg-logo="" group-title="SPORT",BA - ARENA SPORT 6 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059877
-#EXTINF:-1 tvg-id="RS - ARENA SPORT 1x2 HD" tvg-name="RS - ARENA SPORT 1x2 HD" tvg-logo="" group-title="SPORT",RS - ARENA SPORT 1x2 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059855
-#EXTINF:-1 tvg-id="RS - ARENA SPORT 6 HD" tvg-name="RS - ARENA SPORT 6 HD" tvg-logo="" group-title="SPORT",RS - ARENA SPORT 6 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059850
-#EXTINF:-1 tvg-id="RS - ARENA SPORT 7 HD" tvg-name="RS - ARENA SPORT 7 HD" tvg-logo="" group-title="SPORT",RS - ARENA SPORT 7 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059851
-#EXTINF:-1 tvg-id="RS - ARENA SPORT 8 HD" tvg-name="RS - ARENA SPORT 8 HD" tvg-logo="" group-title="SPORT",RS - ARENA SPORT 8 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059852
-#EXTINF:-1 tvg-id="RS - ARENA SPORT 9 HD" tvg-name="RS - ARENA SPORT 9 HD" tvg-logo="" group-title="SPORT",RS - ARENA SPORT 9 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059853
-#EXTINF:-1 tvg-id="RS - ARENA SPORT 10 HD" tvg-name="RS - ARENA SPORT 10 HD" tvg-logo="" group-title="SPORT",RS - ARENA SPORT 10 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1059854
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 1 FHD" tvg-name="ALB - SUPER SPORT 1 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 1 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/491819
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 1 HD" tvg-name="ALB - SUPER SPORT 1 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 1 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53770
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 2 FHD" tvg-name="ALB - SUPER SPORT 2 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 2 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/762534
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 2 HD" tvg-name="ALB - SUPER SPORT 2 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 2 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53769
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 3 FHD" tvg-name="ALB - SUPER SPORT 3 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 3 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1112121
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 3 HD" tvg-name="ALB - SUPER SPORT 3 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 3 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53767
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 4 FHD" tvg-name="ALB - SUPER SPORT 4 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 4 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/491810
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 4 HD" tvg-name="ALB - SUPER SPORT 4 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 4 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/326620
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 5 FHD" tvg-name="ALB - SUPER SPORT 5 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 5 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1208006
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 5 HD" tvg-name="ALB - SUPER SPORT 5 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 5 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53763
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 6 FHD" tvg-name="ALB - SUPER SPORT 6 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 6 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/491809
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 6 HD" tvg-name="ALB - SUPER SPORT 6 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 6 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1026476
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 7 FHD" tvg-name="ALB - SUPER SPORT 7 FHD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 7 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1208003
-#EXTINF:-1 tvg-id="ALB - SUPER SPORT 7 HD" tvg-name="ALB - SUPER SPORT 7 HD" tvg-logo="" group-title="SPORT",ALB - SUPER SPORT 7 HD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53761
-#EXTINF:-1 tvg-id="ALB - TRING SPORT NEWS FHD" tvg-name="ALB - TRING SPORT NEWS FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT NEWS FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53759
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 1 FHD" tvg-name="ALB - TRING SPORT 1 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 1 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165923
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 1 FHD [BK1]" tvg-name="ALB - TRING SPORT 1 FHD [BK1]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 1 FHD [BK1]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53757
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 1 FHD [BK2]" tvg-name="ALB - TRING SPORT 1 FHD [BK2]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 1 FHD [BK2]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165919
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 2 FHD" tvg-name="ALB - TRING SPORT 2 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 2 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165922
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 2 FHD [BK1]" tvg-name="ALB - TRING SPORT 2 FHD [BK1]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 2 FHD [BK1]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/53756
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 2 FHD [BK2]" tvg-name="ALB - TRING SPORT 2 FHD [BK2]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 2 FHD [BK2]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165918
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 3 FHD" tvg-name="ALB - TRING SPORT 3 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 3 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165921
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 3 FHD [BK1]" tvg-name="ALB - TRING SPORT 3 FHD [BK1]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 3 FHD [BK1]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/150350
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 3 FHD [BK2]" tvg-name="ALB - TRING SPORT 3 FHD [BK2]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 3 FHD [BK2]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165917
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 4 FHD" tvg-name="ALB - TRING SPORT 4 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 4 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165920
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 4 FHD [BK1]" tvg-name="ALB - TRING SPORT 4 FHD [BK1]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 4 FHD [BK1]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/150351
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 4 FHD [BK2]" tvg-name="ALB - TRING SPORT 4 FHD [BK2]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 4 FHD [BK2]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1165916
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 5 FHD" tvg-name="ALB - TRING SPORT 5 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 5 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1356827
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 5 FHD [BK1]" tvg-name="ALB - TRING SPORT 5 FHD [BK1]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 5 FHD [BK1]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/362569
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 5 FHD [BK2]" tvg-name="ALB - TRING SPORT 5 FHD [BK2]" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 5 FHD [BK2]
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/362571
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 6 FHD" tvg-name="ALB - TRING SPORT 6 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 6 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1356828
-#EXTINF:-1 tvg-id="ALB - TRING SPORT 7 FHD" tvg-name="ALB - TRING SPORT 7 FHD" tvg-logo="" group-title="SPORT",ALB - TRING SPORT 7 FHD
-http://mdlcrz28.xyz:80/BekRogova2/EE954CE1FE83/1356829
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 1 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 1 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482884
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 2 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 2 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482885
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 3 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 3 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482886
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 4 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 4 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482887
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 5 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 5 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482888
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 6 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 6 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482889
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 7 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 7 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482890
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 8 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 8 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482891
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 9 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 9 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482892
+#EXTINF:-1 tvg-id="" tvg-name="FR - DAZN SERIE-A 10 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="SPORT",FR - DAZN SERIE-A 10 FHD
+http://ayoumas.vip:80/B6AX04M2RL5L5YD/cHc5vIYsOv/1482893
 
 #EXTINF:-1 tvg-id="SetantaSports3.ge@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="SPORT",Setanta Sports 3 (1080p)
 http://85.117.61.84/setanta3/index.m3u8
@@ -4403,26 +4269,7 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="F1 TV" tvg-name="F1 TV" tvg-logo="" group-title="SPORT",DAZN (UK) (🇬🇧)
 https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 1 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482884
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 2 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482885
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 3 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482886
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 4 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482887
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 5 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482888
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 6 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482889
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 7 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482890
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 8 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482891
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 9 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482892
-#EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",DAZN SERIE-A 10 FHD
-http://fmsjaytm.44rahali.com:80/7A5L8Q9/XDDJDQ0/1482893
+
 #EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",PT| SPORT TV 1 4K
 http://fnwdwrqv.msupbelac.xyz:80/EKTP4N7M/JULQNKPD/1414181
 #EXTINF:-1 tvg-id="┃UK┃ SERIE A - INTER MILAN FHD" tvg-name="┃UK┃ SERIE A - INTER MILAN FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SERIE A ITALY/INTER MILAN.png" group-title="SPORT",PT| SPORT TV 1 HD
@@ -4458,7 +4305,7 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
 http://88.212.15.50/live/test_sport_2/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport2.sk@HD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/f/ff/Sport_2_%282020-.n.v.%29.png" group-title="SPORT",Sport 2 (Slovakia)
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
-#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="Sport",Sport (Slovakia) (1080p)
+#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="SPORT",Sport (Slovakia) (1080p)
 http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755" group-title="SPORT",Sport Extra (576p)
 http://91.235.165.117:8001/play/a087/index.m3u8
@@ -4566,13 +4413,6 @@ https://cdnlivetv.tv/secure/api/v1/6a288d2a81d8192bb76cc34a/playlist.m3u8?token=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6a288d2a81d8192bb76cc34e/playlist.m3u8?token=NmEyODhkMmE4MWQ4MTkyYmI3NmNjMzRlOjE3OTE0MDY4MTI2OTI6Y2RubGl2ZXR2LnR2OjZmN2M4MDM1Yjk3M2YwMGEuYjBlNTNhOTQ4ZDgxNmQ2OTlhMjYwMjljZjIxM2VlYTM4ZjNlZWU1YTZhMTYzOTk0NzBhZjc2OTY3Y2NlY2Q2Yw
 
-
-#EXTINF:-1 tvg-chno="52" tvg-id="DAZN.1.de" tvg-name="DAZN 1 Germany" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/dazn1-de.png" group-title="SPORT",DAZN 1 Germany
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6a288d2b81d8192bb76ccca0/playlist.m3u8?token=NmEyODhkMmI4MWQ4MTkyYmI3NmNjY2EwOjE3OTE0MDY4MDQ5MjM6Y2RubGl2ZXR2LnR2OjBlNGE3MzQ0ODFkNjE1MGYuNGMxOTQ4NzU1OTBiN2NmYzExY2Q4MjY0NjNkODRkNTFiZDM2OWViMTQzODcwYWEwNWQ3MDc3YWQ4ZDI4ZmFlNw
-#EXTINF:-1 tvg-chno="53" tvg-id="DAZN.2.de" tvg-name="DAZN 2 Germany" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/dazn2-de.png" group-title="SPORT",DAZN 2 Germany
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6a288d2b81d8192bb76ccca2/playlist.m3u8?token=NmEyODhkMmI4MWQ4MTkyYmI3NmNjY2EyOjE3OTE0MDY4MDUwNjg6Y2RubGl2ZXR2LnR2OjE0MmM1M2VlYjVmOWYwMGUuMDI3ZmYzOTkwYWVjODQwNjc4ZjgwNjFhYThjNjQwNWQ4NmNiYWE2MzQwNmYwYTNjZTM1OGJlZGM5MmEzY2M4Zg
 
 
 #EXTINF:-1 tvg-id="CBS Sports HQ" tvg-name="CBS Sports HQ" tvg-logo="" group-title="SPORT",CBS Sports HQ
